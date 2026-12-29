@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Secure Auth</title><link rel="stylesheet" href="style.css"></head><body>
+<main>
+<h1 id="title">Log in</h1>
+<form id="login" data-title="Log in">
+  <input name="email" type="email" placeholder="Email" required>
+  <input name="password" type="password" placeholder="Password" required>
+  <button>Log in</button>
+  <p><a href="#register">Create account</a> | <a href="#forgot">Forgot password?</a></p>
+</form>
+<form id="register" data-title="Create account" hidden>
+  <input name="name" placeholder="Name" required minlength="2" maxlength="50">
+  <input name="email" type="email" placeholder="Email" required>
+  <input name="password" type="password" placeholder="Password (8+, letters and numbers)" required minlength="8">
+  <button>Register</button>
+  <p><a href="#login">Back to log in</a></p>
+</form>
+<form id="verify" data-title="Verify email" hidden>
+  <input name="email" type="email" placeholder="Email" required>
+  <input name="otp" inputmode="numeric" pattern="\d{6}" placeholder="6-digit OTP" required>
+  <button>Verify OTP</button>
+  <p><button type="button" class="resend">Resend OTP</button> <a href="#login">Back to log in</a></p>
+</form>
+<form id="forgot" data-title="Forgot password" hidden>
+  <input name="email" type="email" placeholder="Email" required>
+  <button>Send OTP</button>
+  <p><a href="#login">Back to log in</a></p>
+</form>
+<form id="reset" data-title="Reset password" hidden>
+  <input name="email" type="email" placeholder="Email" required>
+  <input name="otp" inputmode="numeric" pattern="\d{6}" placeholder="6-digit OTP" required>
+  <input name="password" type="password" placeholder="New password" required minlength="8">
+  <button>Change password</button>
+  <p><button type="button" class="resend">Resend OTP</button> <a href="#login">Back to log in</a></p>
+</form>
+<p id="msg" role="status"></p>
+</main>
+<script src="auth.js"></script></body></html>

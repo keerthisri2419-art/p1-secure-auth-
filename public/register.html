@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create account</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Create account</h1>
+<form id="register"><label>Name<input name="name" maxlength="50" required></label><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" minlength="8" required></label><button>Send OTP</button></form>
+<form id="verify" hidden><label>OTP<input name="otp" inputmode="numeric" maxlength="6" required></label><button>Verify email</button></form>
+<p><a href="index.html">Back to log in</a></p>
+<p id="msg" role="status"></p></main><script src="app.js"></script></body></html>
